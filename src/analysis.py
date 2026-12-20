@@ -30,3 +30,19 @@ def summarize(cars, measured, makes, years):
         for name, price in groups.items():
             lines.append(f"{name}: {price:.2f}")
     return lines
+
+
+def numpy_stats(cars, measured):
+    values = np.array([c["price"] for c in cars])
+    above_average = values[values > values.mean()]
+    table = np.array([[c["hp"], c["price"]] for c in measured])
+    return [
+        "\nNumPy",
+        f"Форма массива цен: {values.shape}",
+        f"Средняя цена: {values.mean():.2f} USD, максимум: {values.max()} USD",
+        f"Выше среднего: {len(above_average)}",
+        f"Форма таблицы: {table.shape}",
+        "Первые три пары (л. с., USD):",
+        str(table[:3, :2]),
+        f"Корреляция мощности и цены: {np.corrcoef(table.T)[0, 1]:.3f}",
+    ]
