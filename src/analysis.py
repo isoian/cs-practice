@@ -46,3 +46,19 @@ def numpy_stats(cars, measured):
         str(table[:3, :2]),
         f"Корреляция мощности и цены: {np.corrcoef(table.T)[0, 1]:.3f}",
     ]
+
+
+def main():
+    cars = load_data()
+    measured = [c for c in cars if c["hp"] and c["hp"] > 0]
+    makes = group_prices(cars, "make")
+    years = group_prices(cars, "year")
+    lines = summarize(cars, measured, makes, years) + numpy_stats(cars, measured)
+    text = "\n".join(lines)
+    print(text)
+    (ROOT / "results").mkdir(exist_ok=True)
+    (ROOT / "results/answers.txt").write_text(text + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
