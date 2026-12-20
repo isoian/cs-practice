@@ -1,4 +1,5 @@
 import numpy as np
+from charts import draw
 from load_data import ROOT, load_data
 
 
@@ -56,6 +57,7 @@ def main():
     lines = summarize(cars, measured, makes, years) + numpy_stats(cars, measured)
     text = "\n".join(lines)
     print(text)
+    draw(cars, measured, makes, years)
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results/answers.txt").write_text(text + "\n", encoding="utf-8")
 

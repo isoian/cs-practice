@@ -35,3 +35,16 @@ def draw(cars, measured, makes, years):
     ax.bar_label(bars, fmt="%.1f", padding=4)
     ax.set_xlim(0, max(makes.values()) / 1000 * 1.15)
     save(fig, "makes.png")
+
+    prices = [c["price"] for c in cars]
+    fig, ax = plot("Распределение цен", "Цена, USD (логарифмическая шкала)", "Число записей")
+    ax.hist(prices, bins=np.geomspace(min(prices), max(prices), 35),
+            color=blue, edgecolor="white")
+    ax.set_xscale("log")
+    save(fig, "prices.png")
+
+    fig, ax = plot("Мощность двигателя и цена", "Мощность, л. с.", "Цена, USD (логарифмическая шкала)")
+    ax.scatter([c["hp"] for c in measured], [c["price"] for c in measured],
+               s=10, alpha=.25, color=blue, linewidths=0)
+    ax.set_yscale("log")
+    save(fig, "power.png")
