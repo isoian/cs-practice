@@ -1,8 +1,10 @@
 # Автомобили 1990–2017 годов
 
-Учебный проект [@isoian](https://github.com/isoian) по ОКН. Для подготовки кода, графиков и отчёта использовался Codex.
+Учебный проект [@isoian](https://github.com/isoian) по ОКН. В подготовке кода, графиков, шаблона дашборда и отчёта помогал Codex.
 
 **Как различается средняя цена автомобилей по маркам и модельным годам и как она связана с мощностью двигателя?**
+
+[Открыть дашборд в Yandex DataLens](https://datalens.yandex/zi2fhzo7bgbqh?_share_link=public) · [Снимок дашборда](dashboard/dashboard.png) · [Пять выводов](report.md)
 
 Использован [Car Features and MSRP](https://www.kaggle.com/datasets/CooperUnion/cardataset) в виде [открытого CSV](https://raw.githubusercontent.com/alexeygrigorev/mlbookcamp-code/master/chapter-02-car-price/data.csv). Копия находится в data/source.csv. Единица анализа — строка с характеристиками автомобиля. Цены взяты из MSRP в долларах США. Год обозначает модельный год автомобиля, а не дату продажи.
 
@@ -16,7 +18,15 @@
 
 Программа выводит [результаты](results/answers.txt), обновляет этот файл и сохраняет четыре PNG. Для сравнения цен используются все 11 914 строк. В 69 строках нет мощности. Для остальных программа делит цену на мощность каждой машины, затем усредняет полученные значения. Результат — 140,27 USD за л. с.
 
-[Выводы](report.md) · [Инструкция для DataLens](dashboard/README.md) · [Статус публикации](dashboard/LINK.txt)
+## Дашборд
+
+На [публичном дашборде в DataLens](https://datalens.yandex/zi2fhzo7bgbqh?_share_link=public) есть фильтры по марке и модельному году. Если выбрать BMW, в таблице останется 334 записи со средней ценой 61 546,76 USD. Если дополнительно выбрать 2011 год, останется 6 записей со средней ценой 45 997,50 USD. Кнопка «Сбросить» возвращает всю выборку.
+
+[Ссылка в текстовом файле](dashboard/LINK.txt) · [Формулы и настройки](dashboard/README.md)
+
+[![Дашборд без выбранных фильтров](dashboard/dashboard.png)](https://datalens.yandex/zi2fhzo7bgbqh?_share_link=public)
+
+## Графики Matplotlib
 
 ![Годы](charts/years.png)
 ![Марки](charts/makes.png)
