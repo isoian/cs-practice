@@ -1,0 +1,2751 @@
+{
+  "export": {
+    "version": "v1",
+    "entries": {
+      "connection": {
+        "0": {
+          "connection": {
+            "name": "Автомобили",
+            "db_type": "file",
+            "sources": [
+              {
+                "id": "67713c25-9186-4e03-b326-0668feedc521",
+                "title": "source.csv",
+                "file_id": "******"
+              }
+            ],
+            "description": "В меню файла source.csv выберите «Заменить» и загрузите одноимённый CSV из архива.",
+            "workbook_id": null,
+            "component_errors": {
+              "items": []
+            },
+            "data_export_forbidden": "off"
+          }
+        }
+      },
+      "dataset": {
+        "1": {
+          "dataset": {
+            "name": "Цены и характеристики автомобилей",
+            "rls2": {},
+            "sources": [
+              {
+                "id": "749d06a8-5d43-49d1-b31b-7efd67d08a6e",
+                "title": "source.csv",
+                "valid": true,
+                "virtual": false,
+                "managed_by": "user",
+                "parameters": {
+                  "origin_source_id": "67713c25-9186-4e03-b326-0668feedc521"
+                },
+                "raw_schema": [
+                  {
+                    "name": "make",
+                    "title": "Make",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "model",
+                    "title": "Model",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "year",
+                    "title": "Year",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "engine_fuel_type",
+                    "title": "Engine Fuel Type",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "engine_hp",
+                    "title": "Engine HP",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "engine_cylinders",
+                    "title": "Engine Cylinders",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "transmission_type",
+                    "title": "Transmission Type",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "driven_wheels",
+                    "title": "Driven_Wheels",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "number_of_doors",
+                    "title": "Number of Doors",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "market_category",
+                    "title": "Market Category",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "vehicle_size",
+                    "title": "Vehicle Size",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "vehicle_style",
+                    "title": "Vehicle Style",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "highway_mpg",
+                    "title": "highway MPG",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "city_mpg",
+                    "title": "city mpg",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "popularity",
+                    "title": "Popularity",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "msrp",
+                    "title": "MSRP",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  }
+                ],
+                "source_type": "FILE_S3_TABLE",
+                "connection_id": "0",
+                "index_info_set": null
+              }
+            ],
+            "description": "Одна строка соответствует одной записи в Car Features and MSRP. Год означает модельный год. Цена в долларах США.",
+            "revision_id": null,
+            "result_schema": [
+              {
+                "cast": "string",
+                "guid": "make_cars",
+                "type": "DIMENSION",
+                "title": "Make",
+                "valid": true,
+                "hidden": false,
+                "source": "make",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "model_cars",
+                "type": "DIMENSION",
+                "title": "Model",
+                "valid": true,
+                "hidden": false,
+                "source": "model",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "year_cars",
+                "type": "DIMENSION",
+                "title": "Year",
+                "valid": true,
+                "hidden": false,
+                "source": "year",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "engine_fuel_type_cars",
+                "type": "DIMENSION",
+                "title": "Engine Fuel Type",
+                "valid": true,
+                "hidden": false,
+                "source": "engine_fuel_type",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "engine_hp_cars",
+                "type": "DIMENSION",
+                "title": "Engine HP",
+                "valid": true,
+                "hidden": false,
+                "source": "engine_hp",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "engine_cylinders_cars",
+                "type": "DIMENSION",
+                "title": "Engine Cylinders",
+                "valid": true,
+                "hidden": false,
+                "source": "engine_cylinders",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "transmission_type_cars",
+                "type": "DIMENSION",
+                "title": "Transmission Type",
+                "valid": true,
+                "hidden": false,
+                "source": "transmission_type",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "driven_wheels_cars",
+                "type": "DIMENSION",
+                "title": "Driven_Wheels",
+                "valid": true,
+                "hidden": false,
+                "source": "driven_wheels",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "number_of_doors_cars",
+                "type": "DIMENSION",
+                "title": "Number of Doors",
+                "valid": true,
+                "hidden": false,
+                "source": "number_of_doors",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "market_category_cars",
+                "type": "DIMENSION",
+                "title": "Market Category",
+                "valid": true,
+                "hidden": false,
+                "source": "market_category",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "vehicle_size_cars",
+                "type": "DIMENSION",
+                "title": "Vehicle Size",
+                "valid": true,
+                "hidden": false,
+                "source": "vehicle_size",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "vehicle_style_cars",
+                "type": "DIMENSION",
+                "title": "Vehicle Style",
+                "valid": true,
+                "hidden": false,
+                "source": "vehicle_style",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "highway_mpg_cars",
+                "type": "DIMENSION",
+                "title": "highway MPG",
+                "valid": true,
+                "hidden": false,
+                "source": "highway_mpg",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "city_mpg_cars",
+                "type": "DIMENSION",
+                "title": "city mpg",
+                "valid": true,
+                "hidden": false,
+                "source": "city_mpg",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "popularity_cars",
+                "type": "DIMENSION",
+                "title": "Popularity",
+                "valid": true,
+                "hidden": false,
+                "source": "popularity",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "msrp_cars",
+                "type": "DIMENSION",
+                "title": "MSRP",
+                "valid": true,
+                "hidden": false,
+                "source": "msrp",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "float",
+                "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                "type": "MEASURE",
+                "title": "Цена в тысячах USD",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "[MSRP] / 1000.0",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "float",
+                "managed_by": "user",
+                "aggregation": "avg",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "[msrp_cars] / 1000.0",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "float",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "float",
+                "guid": "9e045abf-bd88-4465-909c-5ed73f7b5b36",
+                "type": "MEASURE",
+                "title": "USD за л. с.",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "IF([Engine HP] > 0, [MSRP] / [Engine HP], NULL)",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "float",
+                "managed_by": "user",
+                "aggregation": "avg",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "IF([engine_hp_cars] > 0, [msrp_cars] / [engine_hp_cars], NULL)",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "float",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                "type": "MEASURE",
+                "title": "Записей",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "COUNT([MSRP])",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "COUNT([msrp_cars])",
+                "default_value": null,
+                "autoaggregated": true,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": true,
+                "has_auto_aggregation": true
+              },
+              {
+                "cast": "float",
+                "guid": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                "type": "MEASURE",
+                "title": "Цена, USD",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "AVG([MSRP])",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "float",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "AVG([msrp_cars])",
+                "default_value": null,
+                "autoaggregated": true,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "float",
+                "aggregation_locked": true,
+                "has_auto_aggregation": true
+              },
+              {
+                "cast": "integer",
+                "guid": "2e5bf645-ecce-4f09-918d-c5933f6f38c4",
+                "type": "MEASURE",
+                "title": "Место по цене",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "RANK(AVG([MSRP]), \"desc\")",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "RANK(AVG([msrp_cars]), \"desc\")",
+                "default_value": null,
+                "autoaggregated": true,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": true,
+                "has_auto_aggregation": true
+              }
+            ],
+            "source_avatars": [
+              {
+                "id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                "title": "source.csv",
+                "valid": true,
+                "is_root": true,
+                "virtual": false,
+                "source_id": "749d06a8-5d43-49d1-b31b-7efd67d08a6e",
+                "managed_by": "user"
+              }
+            ],
+            "preview_enabled": true,
+            "avatar_relations": [],
+            "component_errors": {
+              "items": []
+            },
+            "template_enabled": false,
+            "result_schema_aux": {
+              "inter_dependencies": {
+                "deps": [
+                  {
+                    "dep_field_id": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                    "ref_field_ids": [
+                      "msrp_cars"
+                    ]
+                  },
+                  {
+                    "dep_field_id": "9e045abf-bd88-4465-909c-5ed73f7b5b36",
+                    "ref_field_ids": [
+                      "engine_hp_cars",
+                      "msrp_cars"
+                    ]
+                  },
+                  {
+                    "dep_field_id": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                    "ref_field_ids": [
+                      "msrp_cars"
+                    ]
+                  },
+                  {
+                    "dep_field_id": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                    "ref_field_ids": [
+                      "msrp_cars"
+                    ]
+                  },
+                  {
+                    "dep_field_id": "2e5bf645-ecce-4f09-918d-c5933f6f38c4",
+                    "ref_field_ids": [
+                      "msrp_cars"
+                    ]
+                  }
+                ]
+              }
+            },
+            "obligatory_filters": [],
+            "data_export_forbidden": false,
+            "load_preview_by_default": true
+          }
+        }
+      },
+      "widget": {
+        "2": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [
+                  {
+                    "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                    "type": "MEASURE",
+                    "title": "Цена в тысячах USD",
+                    "source": "",
+                    "data_type": "float",
+                    "datasetId": "1",
+                    "direction": "DESC"
+                  }
+                ],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [
+                  {
+                    "cast": "float",
+                    "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                    "type": "MEASURE",
+                    "title": "Цена в тысячах USD",
+                    "valid": true,
+                    "hidden": false,
+                    "source": "",
+                    "formula": "[MSRP] / 1000.0",
+                    "virtual": false,
+                    "avatar_id": null,
+                    "calc_mode": "formula",
+                    "data_type": "float",
+                    "managed_by": "user",
+                    "aggregation": "avg",
+                    "description": "",
+                    "ui_settings": "",
+                    "guid_formula": "[msrp_cars] / 1000.0",
+                    "default_value": null,
+                    "autoaggregated": false,
+                    "lock_aggregation": false,
+                    "value_constraint": null,
+                    "initial_data_type": "float",
+                    "aggregation_locked": false,
+                    "has_auto_aggregation": false,
+                    "id": "measure-0",
+                    "datasetId": "1",
+                    "datasetName": "Цены и характеристики автомобилей",
+                    "formatting": {
+                      "format": "number",
+                      "prefix": "",
+                      "postfix": "",
+                      "labelMode": "absolute",
+                      "precision": 1,
+                      "showRankDelimiter": true
+                    },
+                    "mode": "absolute"
+                  }
+                ],
+                "shapes": [],
+                "filters": [
+                  {
+                    "guid": "2e5bf645-ecce-4f09-918d-c5933f6f38c4",
+                    "type": "MEASURE",
+                    "title": "Место по цене",
+                    "calc_mode": "formula",
+                    "datasetId": "1",
+                    "filter": {
+                      "value": [
+                        "10"
+                      ],
+                      "operation": {
+                        "code": "LTE"
+                      }
+                    }
+                  }
+                ],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "1"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {
+                  "labelsPosition": "outside"
+                },
+                "visualization": {
+                  "id": "bar",
+                  "name": "label_visualization-bar",
+                  "type": "column",
+                  "allowSort": true,
+                  "iconProps": {
+                    "id": "visBar",
+                    "width": "24"
+                  },
+                  "allowFilters": true,
+                  "placeholders": [
+                    {
+                      "id": "y",
+                      "type": "y",
+                      "items": [
+                        {
+                          "cast": "string",
+                          "guid": "make_cars",
+                          "type": "DIMENSION",
+                          "title": "Make",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "make",
+                          "formula": "",
+                          "virtual": false,
+                          "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                          "calc_mode": "direct",
+                          "data_type": "string",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "string",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "dimension-0",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей"
+                        }
+                      ],
+                      "title": "section_y",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 2,
+                      "required": false,
+                      "allowedDataTypes": {},
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "holidays": "off",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "DD.MM.YYYY"
+                      }
+                    },
+                    {
+                      "id": "x",
+                      "type": "x",
+                      "items": [
+                        {
+                          "cast": "float",
+                          "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                          "type": "MEASURE",
+                          "title": "Цена в тысячах USD",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "[MSRP] / 1000.0",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "float",
+                          "managed_by": "user",
+                          "aggregation": "avg",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "[msrp_cars] / 1000.0",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "float",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "measure-0",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей",
+                          "formatting": {
+                            "format": "number",
+                            "prefix": "",
+                            "postfix": "",
+                            "labelMode": "absolute",
+                            "precision": 2,
+                            "showRankDelimiter": true
+                          }
+                        }
+                      ],
+                      "title": "section_x",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "holidays": "off",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "DD.MM.YYYY",
+                        "nulls": "ignore",
+                        "scale": "auto",
+                        "scaleValue": "0-max"
+                      }
+                    }
+                  ],
+                  "allowLayerFilters": false,
+                  "allowColors": true,
+                  "allowLabels": true,
+                  "availableLabelModes": [
+                    "absolute"
+                  ],
+                  "colorsCapacity": 2,
+                  "labelsCapacity": 1
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "make_cars",
+                      "title": "Make",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "model_cars",
+                      "title": "Model",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "year_cars",
+                      "title": "Year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_fuel_type_cars",
+                      "title": "Engine Fuel Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_hp_cars",
+                      "title": "Engine HP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_cylinders_cars",
+                      "title": "Engine Cylinders",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "transmission_type_cars",
+                      "title": "Transmission Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "driven_wheels_cars",
+                      "title": "Driven_Wheels",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "number_of_doors_cars",
+                      "title": "Number of Doors",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "market_category_cars",
+                      "title": "Market Category",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_size_cars",
+                      "title": "Vehicle Size",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_style_cars",
+                      "title": "Vehicle Style",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "highway_mpg_cars",
+                      "title": "highway MPG",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "city_mpg_cars",
+                      "title": "city mpg",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "popularity_cars",
+                      "title": "Popularity",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "msrp_cars",
+                      "title": "MSRP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                      "title": "Цена в тысячах USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "9e045abf-bd88-4465-909c-5ed73f7b5b36",
+                      "title": "USD за л. с.",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                      "title": "Записей",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                      "title": "Цена, USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e5bf645-ecce-4f09-918d-c5933f6f38c4",
+                      "title": "Место по цене",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "10 марок с самой высокой средней ценой, тыс. USD",
+            "type": "d3_wizard_node",
+            "annotation": {
+              "description": "Рейтинг пересчитывается после выбора марки и года."
+            }
+          }
+        },
+        "3": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [
+                  {
+                    "guid": "year_cars",
+                    "type": "DIMENSION",
+                    "title": "Year",
+                    "source": "year",
+                    "data_type": "integer",
+                    "datasetId": "1",
+                    "direction": "ASC"
+                  }
+                ],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [],
+                "shapes": [],
+                "filters": [],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "1"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {},
+                "visualization": {
+                  "id": "line",
+                  "name": "label_visualization-line",
+                  "type": "line",
+                  "allowSort": true,
+                  "iconProps": {
+                    "id": "visLines",
+                    "width": "24"
+                  },
+                  "allowFilters": true,
+                  "placeholders": [
+                    {
+                      "id": "x",
+                      "type": "x",
+                      "items": [
+                        {
+                          "cast": "integer",
+                          "guid": "year_cars",
+                          "type": "DIMENSION",
+                          "title": "Year",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "year",
+                          "formula": "",
+                          "virtual": false,
+                          "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                          "calc_mode": "direct",
+                          "data_type": "integer",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "integer",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "dimension-2",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей"
+                        }
+                      ],
+                      "title": "section_x",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 1,
+                      "required": true,
+                      "allowedDataTypes": {},
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "holidays": "off",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "DD.MM.YYYY",
+                        "axisModeMap": {
+                          "year_cars": "continuous"
+                        },
+                        "scale": "auto",
+                        "scaleValue": "min-max"
+                      }
+                    },
+                    {
+                      "id": "y",
+                      "type": "y",
+                      "items": [
+                        {
+                          "cast": "float",
+                          "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                          "type": "MEASURE",
+                          "title": "Цена в тысячах USD",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "[MSRP] / 1000.0",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "float",
+                          "managed_by": "user",
+                          "aggregation": "avg",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "[msrp_cars] / 1000.0",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "float",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "measure-0",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей",
+                          "formatting": {
+                            "format": "number",
+                            "prefix": "",
+                            "postfix": "",
+                            "labelMode": "absolute",
+                            "precision": 2,
+                            "showRankDelimiter": true
+                          }
+                        }
+                      ],
+                      "title": "section_y",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "holidays": "off",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "DD.MM.YYYY",
+                        "nulls": "ignore",
+                        "scale": "auto",
+                        "scaleValue": "0-max"
+                      }
+                    },
+                    {
+                      "id": "y2",
+                      "type": "y2",
+                      "items": [],
+                      "title": "section_y2",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "holidays": "off",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "DD.MM.YYYY",
+                        "nulls": "ignore",
+                        "scale": "auto",
+                        "scaleValue": "0-max"
+                      }
+                    }
+                  ],
+                  "allowLayerFilters": false,
+                  "allowColors": true,
+                  "allowLabels": true,
+                  "availableLabelModes": [
+                    "absolute"
+                  ],
+                  "allowShapes": true,
+                  "shapesCapacity": 1,
+                  "allowSegments": true,
+                  "colorsCapacity": 1
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "make_cars",
+                      "title": "Make",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "model_cars",
+                      "title": "Model",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "year_cars",
+                      "title": "Year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_fuel_type_cars",
+                      "title": "Engine Fuel Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_hp_cars",
+                      "title": "Engine HP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_cylinders_cars",
+                      "title": "Engine Cylinders",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "transmission_type_cars",
+                      "title": "Transmission Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "driven_wheels_cars",
+                      "title": "Driven_Wheels",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "number_of_doors_cars",
+                      "title": "Number of Doors",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "market_category_cars",
+                      "title": "Market Category",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_size_cars",
+                      "title": "Vehicle Size",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_style_cars",
+                      "title": "Vehicle Style",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "highway_mpg_cars",
+                      "title": "highway MPG",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "city_mpg_cars",
+                      "title": "city mpg",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "popularity_cars",
+                      "title": "Popularity",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "msrp_cars",
+                      "title": "MSRP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                      "title": "Цена в тысячах USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "9e045abf-bd88-4465-909c-5ed73f7b5b36",
+                      "title": "USD за л. с.",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                      "title": "Записей",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                      "title": "Цена, USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e5bf645-ecce-4f09-918d-c5933f6f38c4",
+                      "title": "Место по цене",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "Средняя цена по модельным годам, тыс. USD",
+            "type": "d3_wizard_node",
+            "annotation": {
+              "description": "Год относится к модели автомобиля. В выборках разных лет представлены разные машины."
+            }
+          }
+        },
+        "4": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [
+                  {
+                    "id": "inserted-1700000000000",
+                    "mode": "percent",
+                    "type": "PSEUDO",
+                    "title": "Measure Values",
+                    "className": "item pseudo-item measure-item",
+                    "data_type": "float"
+                  }
+                ],
+                "shapes": [],
+                "filters": [],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "1"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {
+                  "legendMode": "show",
+                  "labelsPosition": "outside",
+                  "titleMode": "hide"
+                },
+                "visualization": {
+                  "id": "pie",
+                  "name": "label_visualization-pie",
+                  "type": "pie",
+                  "allowSort": true,
+                  "iconProps": {
+                    "id": "visPie",
+                    "width": "24"
+                  },
+                  "allowFilters": true,
+                  "placeholders": [
+                    {
+                      "id": "dimensions",
+                      "type": "dimensions",
+                      "items": [],
+                      "title": "section_categories",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 1,
+                      "required": false,
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {}
+                    },
+                    {
+                      "id": "colors",
+                      "type": "colors",
+                      "items": [
+                        {
+                          "cast": "string",
+                          "guid": "vehicle_size_cars",
+                          "type": "DIMENSION",
+                          "title": "Vehicle Size",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "vehicle_size",
+                          "formula": "",
+                          "virtual": false,
+                          "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                          "calc_mode": "direct",
+                          "data_type": "string",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "string",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "dimension-10",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей"
+                        }
+                      ],
+                      "title": "section_color",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 1,
+                      "required": false,
+                      "allowedDataTypes": {}
+                    },
+                    {
+                      "id": "measures",
+                      "type": "measures",
+                      "items": [
+                        {
+                          "cast": "integer",
+                          "guid": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                          "type": "MEASURE",
+                          "title": "Записей",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "COUNT([MSRP])",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "integer",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "COUNT([msrp_cars])",
+                          "default_value": null,
+                          "autoaggregated": true,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "integer",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": true,
+                          "id": "measure-2",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей",
+                          "formatting": {
+                            "format": "number",
+                            "prefix": "",
+                            "postfix": "",
+                            "labelMode": "absolute",
+                            "precision": 0,
+                            "showRankDelimiter": true
+                          }
+                        }
+                      ],
+                      "title": "section_measures",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 1,
+                      "required": true,
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {}
+                    }
+                  ],
+                  "allowLayerFilters": false,
+                  "allowLabels": true,
+                  "availableLabelModes": [
+                    "absolute",
+                    "percent"
+                  ]
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "make_cars",
+                      "title": "Make",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "model_cars",
+                      "title": "Model",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "year_cars",
+                      "title": "Year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_fuel_type_cars",
+                      "title": "Engine Fuel Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_hp_cars",
+                      "title": "Engine HP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_cylinders_cars",
+                      "title": "Engine Cylinders",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "transmission_type_cars",
+                      "title": "Transmission Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "driven_wheels_cars",
+                      "title": "Driven_Wheels",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "number_of_doors_cars",
+                      "title": "Number of Doors",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "market_category_cars",
+                      "title": "Market Category",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_size_cars",
+                      "title": "Vehicle Size",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_style_cars",
+                      "title": "Vehicle Style",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "highway_mpg_cars",
+                      "title": "highway MPG",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "city_mpg_cars",
+                      "title": "city mpg",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "popularity_cars",
+                      "title": "Popularity",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "msrp_cars",
+                      "title": "MSRP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                      "title": "Цена в тысячах USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "9e045abf-bd88-4465-909c-5ed73f7b5b36",
+                      "title": "USD за л. с.",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                      "title": "Записей",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                      "title": "Цена, USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e5bf645-ecce-4f09-918d-c5933f6f38c4",
+                      "title": "Место по цене",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "Доли по размеру автомобиля",
+            "type": "d3_wizard_node",
+            "annotation": {
+              "description": "Доля записей каждого класса размера среди всех выбранных строк."
+            }
+          }
+        },
+        "5": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [],
+                "shapes": [],
+                "filters": [
+                  {
+                    "guid": "engine_hp_cars",
+                    "type": "DIMENSION",
+                    "title": "Engine HP",
+                    "calc_mode": "direct",
+                    "datasetId": "1",
+                    "filter": {
+                      "value": [
+                        "0"
+                      ],
+                      "operation": {
+                        "code": "GT"
+                      }
+                    }
+                  }
+                ],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "1"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {},
+                "visualization": {
+                  "id": "scatter",
+                  "name": "label_visualization-scatter",
+                  "type": "line",
+                  "allowSort": true,
+                  "iconProps": {
+                    "id": "visScatter",
+                    "width": "24"
+                  },
+                  "allowFilters": true,
+                  "placeholders": [
+                    {
+                      "id": "x",
+                      "type": "x",
+                      "items": [
+                        {
+                          "cast": "integer",
+                          "guid": "engine_hp_cars",
+                          "type": "DIMENSION",
+                          "title": "Engine HP",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "engine_hp",
+                          "formula": "",
+                          "virtual": false,
+                          "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                          "calc_mode": "direct",
+                          "data_type": "integer",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "integer",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "dimension-4",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей"
+                        }
+                      ],
+                      "title": "section_x",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 1,
+                      "required": true,
+                      "allowedDataTypes": {},
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "manual",
+                        "gridStep": "auto",
+                        "holidays": "off",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "Мощность, л. с.",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "DD.MM.YYYY",
+                        "axisModeMap": {
+                          "engine_hp_cars": "continuous"
+                        },
+                        "scale": "auto",
+                        "scaleValue": "min-max"
+                      }
+                    },
+                    {
+                      "id": "y",
+                      "type": "y",
+                      "items": [
+                        {
+                          "cast": "float",
+                          "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                          "type": "MEASURE",
+                          "title": "Цена в тысячах USD",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "[MSRP] / 1000.0",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "float",
+                          "managed_by": "user",
+                          "aggregation": "avg",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "[msrp_cars] / 1000.0",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "float",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "measure-0",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей",
+                          "formatting": {
+                            "format": "number",
+                            "prefix": "",
+                            "postfix": "",
+                            "labelMode": "absolute",
+                            "precision": 2,
+                            "showRankDelimiter": true
+                          }
+                        }
+                      ],
+                      "title": "section_y",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 1,
+                      "required": true,
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "holidays": "off",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "DD.MM.YYYY",
+                        "nulls": "ignore",
+                        "scale": "auto",
+                        "scaleValue": "0-max"
+                      }
+                    },
+                    {
+                      "id": "points",
+                      "type": "points",
+                      "items": [],
+                      "title": "section_points",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 1,
+                      "allowedDataTypes": {}
+                    },
+                    {
+                      "id": "size",
+                      "type": "measures",
+                      "items": [],
+                      "title": "section_points_size",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "capacity": 1,
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {}
+                    }
+                  ],
+                  "allowLayerFilters": false,
+                  "allowColors": true,
+                  "allowShapes": true,
+                  "shapesCapacity": 1
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "make_cars",
+                      "title": "Make",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "model_cars",
+                      "title": "Model",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "year_cars",
+                      "title": "Year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_fuel_type_cars",
+                      "title": "Engine Fuel Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_hp_cars",
+                      "title": "Engine HP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_cylinders_cars",
+                      "title": "Engine Cylinders",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "transmission_type_cars",
+                      "title": "Transmission Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "driven_wheels_cars",
+                      "title": "Driven_Wheels",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "number_of_doors_cars",
+                      "title": "Number of Doors",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "market_category_cars",
+                      "title": "Market Category",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_size_cars",
+                      "title": "Vehicle Size",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_style_cars",
+                      "title": "Vehicle Style",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "highway_mpg_cars",
+                      "title": "highway MPG",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "city_mpg_cars",
+                      "title": "city mpg",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "popularity_cars",
+                      "title": "Popularity",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "msrp_cars",
+                      "title": "MSRP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                      "title": "Цена в тысячах USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "9e045abf-bd88-4465-909c-5ed73f7b5b36",
+                      "title": "USD за л. с.",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                      "title": "Записей",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                      "title": "Цена, USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e5bf645-ecce-4f09-918d-c5933f6f38c4",
+                      "title": "Место по цене",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "Мощность и цена, тыс. USD",
+            "type": "graph_wizard_node",
+            "annotation": {
+              "description": "Каждая точка показывает среднюю цену для одного значения мощности. Строки без мощности исключены только здесь и в расчёте USD за л. с."
+            }
+          }
+        },
+        "6": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [
+                  {
+                    "guid": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                    "type": "MEASURE",
+                    "title": "Цена, USD",
+                    "source": "",
+                    "data_type": "float",
+                    "datasetId": "1",
+                    "direction": "DESC"
+                  }
+                ],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [],
+                "shapes": [],
+                "filters": [],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "1"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {
+                  "limit": 100,
+                  "pagination": "off",
+                  "pivotFallback": "on"
+                },
+                "visualization": {
+                  "id": "flatTable",
+                  "name": "label_visualization-flat-table",
+                  "type": "table",
+                  "allowSort": true,
+                  "iconProps": {
+                    "id": "visFlatTable",
+                    "width": "24"
+                  },
+                  "allowFilters": true,
+                  "placeholders": [
+                    {
+                      "id": "flat-table-columns",
+                      "type": "flat-table-columns",
+                      "items": [
+                        {
+                          "cast": "string",
+                          "guid": "make_cars",
+                          "type": "DIMENSION",
+                          "title": "Make",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "make",
+                          "formula": "",
+                          "virtual": false,
+                          "avatar_id": "7cc4575b-866e-4622-84ec-6b1d57bc7856",
+                          "calc_mode": "direct",
+                          "data_type": "string",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "string",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "dimension-0",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей",
+                          "fakeTitle": "Марка"
+                        },
+                        {
+                          "cast": "integer",
+                          "guid": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                          "type": "MEASURE",
+                          "title": "Записей",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "COUNT([MSRP])",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "integer",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "COUNT([msrp_cars])",
+                          "default_value": null,
+                          "autoaggregated": true,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "integer",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": true,
+                          "id": "measure-2",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей",
+                          "formatting": {
+                            "format": "number",
+                            "prefix": "",
+                            "postfix": "",
+                            "labelMode": "absolute",
+                            "precision": 0,
+                            "showRankDelimiter": true
+                          }
+                        },
+                        {
+                          "cast": "float",
+                          "guid": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                          "type": "MEASURE",
+                          "title": "Цена, USD",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "AVG([MSRP])",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "float",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "AVG([msrp_cars])",
+                          "default_value": null,
+                          "autoaggregated": true,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "float",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": true,
+                          "id": "measure-3",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей",
+                          "formatting": {
+                            "format": "number",
+                            "prefix": "",
+                            "postfix": "",
+                            "labelMode": "absolute",
+                            "precision": 2,
+                            "showRankDelimiter": true
+                          }
+                        },
+                        {
+                          "cast": "float",
+                          "guid": "9e045abf-bd88-4465-909c-5ed73f7b5b36",
+                          "type": "MEASURE",
+                          "title": "USD за л. с.",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "IF([Engine HP] > 0, [MSRP] / [Engine HP], NULL)",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "float",
+                          "managed_by": "user",
+                          "aggregation": "avg",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "IF([engine_hp_cars] > 0, [msrp_cars] / [engine_hp_cars], NULL)",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "float",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "id": "measure-1",
+                          "datasetId": "1",
+                          "datasetName": "Цены и характеристики автомобилей",
+                          "formatting": {
+                            "format": "number",
+                            "prefix": "",
+                            "postfix": "",
+                            "labelMode": "absolute",
+                            "precision": 2,
+                            "showRankDelimiter": true
+                          }
+                        }
+                      ],
+                      "title": "section_columns",
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "required": true
+                    }
+                  ],
+                  "allowLayerFilters": false,
+                  "allowColors": true
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "make_cars",
+                      "title": "Make",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "model_cars",
+                      "title": "Model",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "year_cars",
+                      "title": "Year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_fuel_type_cars",
+                      "title": "Engine Fuel Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_hp_cars",
+                      "title": "Engine HP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "engine_cylinders_cars",
+                      "title": "Engine Cylinders",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "transmission_type_cars",
+                      "title": "Transmission Type",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "driven_wheels_cars",
+                      "title": "Driven_Wheels",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "number_of_doors_cars",
+                      "title": "Number of Doors",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "market_category_cars",
+                      "title": "Market Category",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_size_cars",
+                      "title": "Vehicle Size",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vehicle_style_cars",
+                      "title": "Vehicle Style",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "highway_mpg_cars",
+                      "title": "highway MPG",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "city_mpg_cars",
+                      "title": "city mpg",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "popularity_cars",
+                      "title": "Popularity",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "msrp_cars",
+                      "title": "MSRP",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "b8a5e8e8-30ca-4520-861d-9100752e137a",
+                      "title": "Цена в тысячах USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "9e045abf-bd88-4465-909c-5ed73f7b5b36",
+                      "title": "USD за л. с.",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "6c87711c-20a8-4145-aa9d-9c15c77ead5f",
+                      "title": "Записей",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "29f6df99-9e4f-4443-9b7e-8198da9bff5b",
+                      "title": "Цена, USD",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e5bf645-ecce-4f09-918d-c5933f6f38c4",
+                      "title": "Место по цене",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "Средние показатели по маркам",
+            "type": "table_wizard_node",
+            "annotation": {
+              "description": "Цена за л. с. вычисляется отдельно для каждой записи с известной мощностью, затем усредняется."
+            }
+          }
+        }
+      },
+      "dash": {
+        "7": {
+          "dash": {
+            "name": "Цены автомобилей · 1990–2017",
+            "data": {
+              "salt": "0.4917230618543782",
+              "tabs": [
+                {
+                  "id": "Car",
+                  "items": [
+                    {
+                      "id": "Grp",
+                      "type": "group_control",
+                      "namespace": "default",
+                      "data": {
+                        "group": [
+                          {
+                            "id": "MkA",
+                            "title": "Марка",
+                            "width": "",
+                            "source": {
+                              "required": false,
+                              "showHint": false,
+                              "datasetId": "1",
+                              "fieldType": "string",
+                              "showTitle": true,
+                              "accentType": null,
+                              "elementType": "select",
+                              "datasetFieldId": "make_cars",
+                              "titlePlacement": "left",
+                              "multiselectable": false,
+                              "datasetFieldType": "DIMENSION"
+                            },
+                            "defaults": {
+                              "make_cars": ""
+                            },
+                            "namespace": "default",
+                            "impactType": "currentTab",
+                            "sourceType": "dataset",
+                            "impactTabsIds": [
+                              "Car"
+                            ],
+                            "placementMode": "auto"
+                          },
+                          {
+                            "id": "YrA",
+                            "title": "Модельный год",
+                            "width": "",
+                            "source": {
+                              "required": false,
+                              "showHint": false,
+                              "datasetId": "1",
+                              "fieldType": "integer",
+                              "showTitle": true,
+                              "accentType": null,
+                              "elementType": "select",
+                              "datasetFieldId": "year_cars",
+                              "titlePlacement": "left",
+                              "multiselectable": false,
+                              "datasetFieldType": "DIMENSION"
+                            },
+                            "defaults": {
+                              "year_cars": ""
+                            },
+                            "namespace": "default",
+                            "impactType": "currentTab",
+                            "sourceType": "dataset",
+                            "impactTabsIds": [
+                              "Car"
+                            ],
+                            "placementMode": "auto"
+                          }
+                        ],
+                        "autoHeight": false,
+                        "buttonApply": false,
+                        "buttonReset": true,
+                        "showGroupName": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        },
+                        "updateControlsOnChange": false
+                      }
+                    },
+                    {
+                      "id": "Wd0",
+                      "type": "widget",
+                      "namespace": "default",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "Tb0",
+                            "hint": "Рейтинг пересчитывается после выбора марки и года.",
+                            "title": "10 марок с самой высокой средней ценой, тыс. USD",
+                            "params": {},
+                            "chartId": "2",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": true,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      }
+                    },
+                    {
+                      "id": "Wd1",
+                      "type": "widget",
+                      "namespace": "default",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "Tb1",
+                            "hint": "Год относится к модели автомобиля. В выборках разных лет представлены разные машины.",
+                            "title": "Средняя цена по модельным годам, тыс. USD",
+                            "params": {},
+                            "chartId": "3",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": true,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      }
+                    },
+                    {
+                      "id": "Wd2",
+                      "type": "widget",
+                      "namespace": "default",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "Tb2",
+                            "hint": "Доля записей каждого класса размера среди всех выбранных строк.",
+                            "title": "Доли по размеру автомобиля",
+                            "params": {},
+                            "chartId": "4",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": true,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      }
+                    },
+                    {
+                      "id": "Wd3",
+                      "type": "widget",
+                      "namespace": "default",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "Tb3",
+                            "hint": "Каждая точка показывает среднюю цену для одного значения мощности. Строки без мощности исключены только здесь и в расчёте USD за л. с.",
+                            "title": "Мощность и цена, тыс. USD",
+                            "params": {},
+                            "chartId": "5",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": true,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      }
+                    },
+                    {
+                      "id": "Wd4",
+                      "type": "widget",
+                      "namespace": "default",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "Tb4",
+                            "hint": "Цена за л. с. вычисляется отдельно для каждой записи с известной мощностью, затем усредняется.",
+                            "title": "Средние показатели по маркам",
+                            "params": {},
+                            "chartId": "6",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": true,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      }
+                    }
+                  ],
+                  "title": "Цены автомобилей",
+                  "layout": [
+                    {
+                      "h": 3,
+                      "i": "Grp",
+                      "w": 36,
+                      "x": 0,
+                      "y": 0
+                    },
+                    {
+                      "h": 16,
+                      "i": "Wd0",
+                      "w": 18,
+                      "x": 0,
+                      "y": 3
+                    },
+                    {
+                      "h": 16,
+                      "i": "Wd1",
+                      "w": 18,
+                      "x": 18,
+                      "y": 3
+                    },
+                    {
+                      "h": 15,
+                      "i": "Wd2",
+                      "w": 10,
+                      "x": 0,
+                      "y": 19
+                    },
+                    {
+                      "h": 15,
+                      "i": "Wd3",
+                      "w": 12,
+                      "x": 10,
+                      "y": 19
+                    },
+                    {
+                      "h": 15,
+                      "i": "Wd4",
+                      "w": 14,
+                      "x": 22,
+                      "y": 19
+                    }
+                  ],
+                  "aliases": {},
+                  "connections": []
+                }
+              ],
+              "counter": 24,
+              "settings": {
+                "hideTabs": true,
+                "expandTOC": false,
+                "globalParams": {},
+                "loadPriority": "charts",
+                "hideDashTitle": false,
+                "silentLoading": false,
+                "autoupdateInterval": null,
+                "dependentSelectors": true,
+                "loadOnlyVisibleCharts": true,
+                "maxConcurrentRequests": null
+              },
+              "schemeVersion": 8
+            },
+            "annotation": {
+              "description": "Как различается средняя цена автомобилей по маркам и модельным годам и как она связана с мощностью двигателя? Источник — Car Features and MSRP."
+            }
+          }
+        }
+      }
+    }
+  },
+  "hash": "manual"
+}
